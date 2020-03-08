@@ -33,7 +33,7 @@ Companyテーブルに登録する情報は、[DBドキュメント](https://ds-
 
 ## クラス設計 (Abstract Factory)
 
-![stock_class_diagram](https://user-images.githubusercontent.com/56133802/76169693-245d5b80-61be-11ea-8ba0-d878a82fa4a5.png)
+![stock_class_diagram](https://user-images.githubusercontent.com/56133802/76170304-fe3aba00-61c3-11ea-90b2-3447a92cb04f.png)
 
 クラス図ではインターフェース(StockAPIクラスやStockCrawlerクラス)を記載していますが、ダックタイピングを利用しているので、実際には作成していません。（設計の意図を分かりやすくするために図に載せています）
 
