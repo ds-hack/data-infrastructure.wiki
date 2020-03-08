@@ -71,4 +71,4 @@ StockManagerクラスは具体的にどのStockAPI,StockCrawlerを使用して�
 
 `get_stock_price()`インタフェースを実装し、Webクローリング経由で株価データを取得する。
 
-StockAPIクラス同様にCrawlerも容易に切り替えが可能となる。今回はhttps://kabutan.jp/からのクローリングを行うKabutanCrawlerクラスを実装した。
+StockAPIクラス同様にCrawlerも容易に切り替えが可能となる。今回はhttps://kabutan.jp/ からのクローリングを行うKabutanCrawlerクラスを実装した。
